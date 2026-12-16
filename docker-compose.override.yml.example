@@ -1,0 +1,12 @@
+# Copie para docker-compose.override.yml (já está no .gitignore)
+# para ajustar portas ou recursos sem alterar o compose versionado.
+#
+#   cp docker-compose.override.yml.example docker-compose.override.yml
+#
+# services:
+#   nginx:
+#     ports:
+#       - "80:80"
+#   db:
+#     ports:
+#       - "3307:3306"
